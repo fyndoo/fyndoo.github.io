@@ -113,3 +113,9 @@ Changelog FDA Standard Zone version from 2026.1 to 2026.2:
 * Added column operationalcosts in table sz_collateral_object
 * Added column existingannualinterestexpense in table sz_collateral_object
 * Added column existingannualrepayment in table sz_collateral_object
+* Added column tenantformattedreferenceid in table sz_collateral
+* Added column tenantformattedreferenceid in table sz_collateral_object_taxation
+
+### Columns Changed
+* Column referenceid in table sz_collateral is now filled with a GUID instead of an INTEGER
+* Column referenceid in table sz_collateral_object_taxation is now filled with a GUID instead of an INTEGER
