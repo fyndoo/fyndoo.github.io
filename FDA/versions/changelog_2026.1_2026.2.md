@@ -119,3 +119,4 @@ Changelog FDA Standard Zone version from 2026.1 to 2026.2:
 ### Columns Changed
 * Column referenceid in table sz_collateral is now filled with a GUID instead of an INTEGER
 * Column referenceid in table sz_collateral_object_taxation is now filled with a GUID instead of an INTEGER
+* Column processnumber in table sz_collateral_object_taxation is now added to the primary key of this table
